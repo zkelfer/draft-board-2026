@@ -9,4 +9,5 @@ SCRATCHED = {
     "terry mclaurin",  # 10/26/26: out for the remainder of the season with a torn left patellar tendon suffered in the 10/19/26 MNF loss to the 49ers, will undergo surgery; HC Dan Quinn confirmed the diagnosis 10/20/26 (TSN, WJLA, Fox Baltimore, WTKR, Newsweek)
     "michael wilson",  # 11/15/26: out for the season with a fractured vertebra in the neck suffered in Week 9 vs. Seahawks; placed on IR 11/10/26, ruled out for the rest of the year by HC Mike LaFleur, prognosis described as good for the future (Yahoo Sports, ESPN, CBS Sports, NBC Sports, Bleacher Report)
     "wandale robinson",  # 11/30/26: out for the season with an ankle injury suffered in the Titans' 40-23 loss to Jacksonville; placed on IR, HC Robert Saleh confirmed 11/18/26 he'll miss the remainder of the year (TSN, WSMV, 4for4, Yardbarker, The Fantasy Footballers)
+    "malik washington",  # 12/3/26: out for the season with a torn ACL suffered in the Dolphins' Week 12 loss to the Jets; placed on IR, HC Jeff Hafley confirmed he'll miss the remainder of the year (TSN, SI, Yardbarker, 4for4, DraftSharks)
 }
