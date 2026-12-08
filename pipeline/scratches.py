@@ -11,4 +11,5 @@ SCRATCHED = {
     "wandale robinson",  # 11/30/26: out for the season with an ankle injury suffered in the Titans' 40-23 loss to Jacksonville; placed on IR, HC Robert Saleh confirmed 11/18/26 he'll miss the remainder of the year (TSN, WSMV, 4for4, Yardbarker, The Fantasy Footballers)
     "malik washington",  # 12/3/26: out for the season with a torn ACL suffered in the Dolphins' Week 12 loss to the Jets; placed on IR, HC Jeff Hafley confirmed he'll miss the remainder of the year (TSN, SI, Yardbarker, 4for4, DraftSharks)
     "jadarian price",  # 12/7/26: out for the season with a torn ACL suffered on a non-contact play in Thursday (12/4/26) practice, will need season-ending knee surgery; HC Mike Macdonald confirmed Saturday 12/6/26 (AP/ESPN, Yahoo Sports, Bleacher Report, SI, Yardbarker)
+    "alec pierce",  # 12/8/26: Colts shutting him down for the rest of the 2026 season (heel injury aggravated in September), eyeing a healthy 2027; reported by NFL Network/Rapoport, confirmed by TSN, ClutchPoints, 4for4, The Fantasy Footballers
 }
